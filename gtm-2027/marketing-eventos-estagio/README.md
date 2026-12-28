@@ -4,7 +4,7 @@
 
 <h3 align="center">From Hourly IT Services to AI-Native Operations</h3>
 
-# Marketing and Events · Internship Technical Challenge
+# Field Marketing · Internship Technical Challenge
 
 **Five days from the invitation · 4–6 hours of work · English**
 
@@ -43,7 +43,7 @@ Use E1 and E2 to plan a small event for people who own release quality. You have
 1. Pick an audience, a title and one concrete lesson. Write a short invitation and a 45-minute agenda that includes the engineer's demonstration.
 2. Compare hosting directly with using the partner venue. Provide a budget for 20 people, a fallback, owners and deadlines for the three most important tasks.
 3. Calculate the previous attendance rate among registrants, the cost per held meeting and the number of qualified opportunities. Explain why booked meetings and qualified opportunities differ.
-4. Write a follow-up for someone who opted in. Define the handoff to a hunter. In the video, introduce the speaker in 30 seconds and show how you would measure the next event.
+4. Write a follow-up for someone who opted in. Define the handoff to the Growth Associate. In the video, introduce the speaker in 30 seconds and show how you would measure the next event.
 
 #### Format and Design Requirements
 
@@ -53,7 +53,7 @@ Use a single offline HTML file in English. Aim for 4–6 slides. Adapt the templ
 
 #### Scenario
 
-You are briefing the engineer and the hunter before the event.
+You are briefing the engineer and the Growth Associate before the event.
 
 #### What You Must Demonstrate
 

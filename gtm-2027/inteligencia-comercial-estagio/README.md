@@ -4,7 +4,7 @@
 
 <h3 align="center">From Hourly IT Services to AI-Native Operations</h3>
 
-# Commercial Intelligence · Internship Technical Challenge
+# Market Intelligence · Internship Technical Challenge
 
 **Five days from the invitation · 4–6 hours of work · English**
 
@@ -16,7 +16,7 @@ Record a 10–15 minute video in English. Keep your camera on, your face visible
 
 **Produce a defensible account recommendation.** We will assess your work on the following criteria.
 
-Source quality, correct units, treatment of uncertainty and whether a hunter can act on the brief.
+Source quality, correct units, treatment of uncertainty and whether a BDR can act on the brief.
 
 ## What is Voidr?
 
@@ -43,7 +43,7 @@ A founder needs to decide which account to research first. Prepare a one-page br
 1. Compare all three accounts in a table. Separate observed evidence, your interpretation and missing information. Include source IDs, dates and outreach restrictions.
 2. Recommend one account. Identify the likely operational owner, a possible sponsor and the information needed before describing either as a buyer.
 3. Compute the observed workload in M2 with units. Show a formula for annual effort, a clearly labeled scenario and a sensitivity check. Explain what you would do with M4.
-4. Give a hunter two questions, a next step and a finding that would reverse your recommendation. In the video, show how you checked a claim suggested by AI.
+4. Give a BDR two questions, a next step and a finding that would reverse your recommendation. In the video, show how you checked a claim suggested by AI.
 
 #### Format and Design Requirements
 
@@ -53,7 +53,7 @@ Use a single offline HTML file in English. Aim for 4–6 slides. Adapt the templ
 
 #### Scenario
 
-A founder challenges your recommendation before assigning a hunter.
+A founder challenges your recommendation before assigning a BDR.
 
 #### What You Must Demonstrate
 
