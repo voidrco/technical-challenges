@@ -4,17 +4,88 @@
 
 <h3 align="center">From Hourly IT Services to AI-Native Operations</h3>
 
-# Voidr technical challenges
+# Technical Challenges
 
-Choose the role in your invitation. Each exercise uses fictional data and includes its submission instructions. If you received an earlier challenge, keep using the link in your original email.
+This repository contains the technical challenges we use in our hiring process at [Voidr](https://voidr.co).
 
-| Role | Assignment |
-| --- | --- |
-| [Outbound Hunter · Junior](./gtm-2027/hunter-prospeccao/) | Earn a first conversation with a technical buyer |
-| [Relationship Hunter · Junior](./gtm-2027/hunter-relacionamento/) | Turn an event conversation into an agreed next step |
-| [GTM Engineer · Junior](./gtm-2027/gtm-engineer-junior/) | Build a reliable queue for commercial follow-up |
-| [Sales Engineer · Junior](./gtm-2027/sales-engineer-junior/) | Demonstrate a safe proof of concept for a release team |
-| [Commercial Intelligence · Internship](./gtm-2027/inteligencia-comercial-estagio/) | Produce a defensible account recommendation |
-| [Marketing and Events · Internship](./gtm-2027/marketing-eventos-estagio/) | Design a technical meetup that leads to useful meetings |
+---
 
-[Open positions at Voidr](https://www.voidr.co/pt-br/empresa/carreiras) · [Contribution guide](./CONTRIBUTING.md) · [License](./LICENSE)
+## Available Positions
+
+Find the role in your invitation. Check [Voidr careers](https://www.voidr.co/pt-br/empresa/carreiras) for current openings.
+
+| Position | Challenge | Description |
+|----------|-----------|-------------|
+| Outbound Hunter · Junior | [Technical challenge](./gtm-2027/hunter-prospeccao/) | Earn a first conversation with a technical buyer |
+| Relationship Hunter · Junior | [Technical challenge](./gtm-2027/hunter-relacionamento/) | Turn an event conversation into an agreed next step |
+| GTM Engineer · Junior | [Technical challenge](./gtm-2027/gtm-engineer-junior/) | Build a reliable queue for commercial follow-up |
+| Sales Engineer · Junior | [Technical challenge](./gtm-2027/sales-engineer-junior/) | Demonstrate a safe proof of concept for a release team |
+| Commercial Intelligence · Internship | [Technical challenge](./gtm-2027/inteligencia-comercial-estagio/) | Produce a defensible account recommendation |
+| Marketing and Events · Internship | [Technical challenge](./gtm-2027/marketing-eventos-estagio/) | Design a technical meetup that leads to useful meetings |
+
+---
+
+## Previous Challenges
+
+If you already received an invitation, follow the link in your original email. The following exercises remain available for earlier hiring processes.
+
+
+| Position | Challenge | Description |
+|----------|-----------|-------------|
+| Account Executive | [AE Technical Challenge](./account-executive/) | Deal strategy and executive pitch simulation |
+| AI Content Engineer | [AI Content Engineer Challenge](./ai-content-engineer/) | Technical content creation with AI tools |
+| AI Deployment | [AI Deployment Challenge](./ai-deployment/) | Preliminary customer diagnosis and value-demonstration plan |
+| AI Sales Engineer | [AI Sales Engineer Challenge](./ai-sales-engineer/) | Account research, personalized outreach, cold call and AI SDR operations for early-career candidates |
+| AI Test Engineer | [AI Test Engineer Technical Challenge](./ai-test-engineer/) | API and Web UI automation with Playwright |
+| BDR | [BDR Technical Challenge](./bdr/) | Prospect research and discovery call simulation |
+| CRO | [CRO Technical Challenge](./cro/) | Revenue strategy and board presentation |
+| RevOps Engineer | [RevOps Engineer Challenge](./revops-engineer/) | Revenue operations diagnosis and technical implementation |
+| RevOps Manager | [RevOps Manager Challenge](./revops-manager/) | Revenue operations strategy, forecasting model, and automation architecture |
+| Sales — Technical Account Executive | [TAE Technical Challenge](./sales-tae/) | Technical discovery, PoC design, and demo close for enterprise engineering buyers |
+| Software Engineer | [Exploratory Testing Agent](./software-engineer/) | AI agent for autonomous web application exploration |
+
+---
+
+## How to Use
+
+1. Navigate to the desired challenge folder
+2. Read the README with instructions carefully
+3. Implement your solution
+4. Follow the submission instructions in the challenge README
+
+---
+
+## Repository Structure
+
+```
+├── account-executive/       # Account Executive Technical Challenge
+├── ai-content-engineer/     # AI Content Engineer Technical Challenge
+├── ai-deployment/           # AI Deployment Technical Challenge
+├── ai-sales-engineer/       # AI Sales Engineer Technical Challenge
+├── ai-test-engineer/        # AI Test Engineer Technical Challenge
+├── bdr/                     # BDR Technical Challenge
+├── cro/                     # Chief Revenue Officer Technical Challenge
+├── gtm-2027/                # Six commercial challenges and shared fictional data
+├── revops-engineer/         # RevOps Engineer Technical Challenge
+├── revops-manager/          # RevOps Manager Technical Challenge
+├── sales-tae/               # Sales — Technical Account Executive Challenge
+└── software-engineer/       # Software Engineer Challenge
+```
+
+---
+
+## Contributing
+
+Found a bug or have suggestions? See our [Contributing Guide](./CONTRIBUTING.md).
+
+## License
+
+MIT License. See [LICENSE](./LICENSE) for details.
+
+## Questions?
+
+For questions about hiring processes, reach out via [voidr.co](https://voidr.co).
+
+---
+
+**Note**: These challenges are used in actual hiring processes. We expect candidates to develop their own original solutions.
