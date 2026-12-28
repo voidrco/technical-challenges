@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="https://unicorn-images.b-cdn.net/277503c3-f842-45d5-88de-69c30719b278?optimizer=gif" width="200" alt="Voidr Logo" />
+</p>
+
+<h3 align="center">From Hourly IT Services to AI-Native Operations</h3>
+
 # Voidr technical challenges
 
 Choose the role in your invitation. Each exercise uses fictional data and includes its submission instructions. If you received an earlier challenge, keep using the link in your original email.

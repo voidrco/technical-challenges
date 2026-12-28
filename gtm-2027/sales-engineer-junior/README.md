@@ -1,8 +1,24 @@
-# Sales Engineer · Junior
+<p align="center">
+  <img src="https://unicorn-images.b-cdn.net/277503c3-f842-45d5-88de-69c30719b278?optimizer=gif" width="200" alt="Voidr Logo" />
+</p>
 
-## Demonstrate a safe proof of concept for a release team
+<h3 align="center">From Hourly IT Services to AI-Native Operations</h3>
 
-Read [the fictional account packet](../case.md). All required data is provided. Do not contact anyone, send messages, access customer systems or use private data. No paid software is needed.
+# Sales Engineer · Junior Technical Challenge
+
+**Five days from the invitation · 4–6 hours of work · English**
+
+## Mandatory video and camera requirement
+
+Record a 10–15 minute video in English. Keep your camera on, your face visible and your voice clear throughout, including while sharing your screen. Verify that the hiring team can open the link. Missing videos require a follow-up before review. We assess your work and explanation. Appearance, accent and production quality do not affect the evaluation.
+
+## Overview
+
+**Demonstrate a safe proof of concept for a release team.** Voidr works alongside enterprise IT teams to automate repetitive tasks. Read [the fictional account packet](../case.md) and check one relevant capability on [Voidr’s website](https://www.voidr.co). Link to the page and distinguish the public capability from what still needs testing in this case.
+
+Use only the supplied evidence for account claims. Do not contact anyone, send campaigns, access customer systems or use private data. No paid software is needed.
+
+## Your mission
 
 Meridian asks you to prove that evidence collection can be faster. You have [synthetic tickets](../tickets.csv) and no access to its systems.
 
@@ -13,14 +29,20 @@ Meridian asks you to prove that evidence collection can be faster. You have [syn
 
 Include the formulas or copyable source and expected results in the HTML.
 
-## What we will review
+## Deliverables
 
-Quality of discovery, working evidence checks, honest limits and adapting the same result to two audiences. We will ask you to adapt your work during a 45-minute conversation. One possible change is “The client will allow read-only access to ticket metadata but no logs.”
+1. **One standalone HTML presentation in English.** Download [the Voidr template](../template.html) using GitHub's download button. Aim for 4–6 slides. Adapt the layouts, remove instructions and placeholders, and put supporting tables or copyable code in the appendix. Check that it opens offline. Use the short account brief as a single slide if your assignment asks for one page.
+2. **A video walkthrough.** Demonstrate the assignment above, explain one choice that changed as you worked and show the evidence behind the decision. For a role-play, record the interaction as part of the walkthrough.
+3. **AI-assisted preparation.** Use AI during the exercise. In the HTML, include one suggestion you checked, corrected or rejected and how you verified it. Identify your contribution. Keep your working notes for the interview.
 
-## Submission
+## Timeline and submission
 
-Allow 4–6 hours. Submit within five days of the invitation, by the deadline in the email. Use AI and show one suggestion you checked, corrected or rejected. Explain your own contribution.
+Stop after six hours and identify anything unfinished. The deadline is five days from the invitation. Reply to your invitation if you need an adjustment or clarification.
 
-Email **hiring@jobs.voidr.co** from your application address with the subject `[ Technical Challenge Voidr ] - Your Full Name`. Include the role, a single self-contained HTML file or a link to it, and an accessible link to a 10–15 minute video. Write and present in English. Keep your camera on and your face visible during screen sharing, with clear audio. The assessment covers the work and how you explain it. We do not score appearance, accent or production quality.
+Email **hiring@jobs.voidr.co** from your application address with the subject `[ Technical Challenge Voidr ] - Your Full Name`. Include the role, your time spent, the HTML file or a download link, and a link to your video. Check access from a signed-out browser before sending.
 
-If you need an adjustment or have a question, reply to the invitation before the deadline.
+## What happens next
+
+We review the following evidence. **Quality of discovery, working evidence checks, honest limits and adapting the same result to two audiences.** If you advance, you will have a 45-minute conversation with the hiring team. Be ready to adapt your work. For example, “The client will allow read-only access to ticket metadata but no logs.” You will receive feedback on the stages you complete.
+
+[Voidr careers](https://www.voidr.co/pt-br/empresa/carreiras)
