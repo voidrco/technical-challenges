@@ -16,10 +16,10 @@ Find the role in your invitation. Check [Voidr careers](https://www.voidr.co/pt-
 
 | Position | Challenge | Description |
 |----------|-----------|-------------|
-| Business Development Representative · Junior | [Technical challenge](./gtm-2027/hunter-prospeccao/) | Earn a first conversation with a technical buyer |
-| Growth Associate · Junior | [Technical challenge](./gtm-2027/hunter-relacionamento/) | Turn an event conversation into an agreed next step |
-| GTM Engineer · Junior | [Technical challenge](./gtm-2027/gtm-engineer-junior/) | Build a reliable queue for commercial follow-up |
-| Sales Engineer · Junior | [Technical challenge](./gtm-2027/sales-engineer-junior/) | Demonstrate a safe proof of concept for a release team |
+| Business Development Representative | [Technical challenge](./gtm-2027/hunter-prospeccao/) | Earn a first conversation with a technical buyer |
+| Growth Associate | [Technical challenge](./gtm-2027/hunter-relacionamento/) | Turn an event conversation into an agreed next step |
+| GTM Engineer | [Technical challenge](./gtm-2027/gtm-engineer-junior/) | Build a reliable queue for commercial follow-up |
+| Sales Engineer | [Technical challenge](./gtm-2027/sales-engineer-junior/) | Demonstrate a safe proof of concept for a release team |
 | Market Intelligence · Internship | [Technical challenge](./gtm-2027/inteligencia-comercial-estagio/) | Produce a defensible account recommendation |
 | Field Marketing · Internship | [Technical challenge](./gtm-2027/marketing-eventos-estagio/) | Design a technical meetup that leads to useful meetings |
 

@@ -4,7 +4,7 @@
 
 <h3 align="center">From Hourly IT Services to AI-Native Operations</h3>
 
-# Growth Associate · Junior Technical Challenge
+# Growth Associate Technical Challenge
 
 **Five days from the invitation · 4–6 hours of work · English**
 

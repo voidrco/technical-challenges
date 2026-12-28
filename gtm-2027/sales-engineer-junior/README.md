@@ -4,7 +4,7 @@
 
 <h3 align="center">From Hourly IT Services to AI-Native Operations</h3>
 
-# Sales Engineer · Junior Technical Challenge
+# Sales Engineer Technical Challenge
 
 **Five days from the invitation · 4–6 hours of work · English**
 
