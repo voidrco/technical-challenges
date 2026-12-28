@@ -14,33 +14,88 @@ Record a 10–15 minute video in English. Keep your camera on, your face visible
 
 ## Overview
 
-**Turn an event conversation into an agreed next step.** Voidr works alongside enterprise IT teams to automate repetitive tasks. Read [the fictional account packet](../case.md) and check one relevant capability on [Voidr’s website](https://www.voidr.co). Link to the page and distinguish the public capability from what still needs testing in this case.
+**Turn an event conversation into an agreed next step.** We will assess your work on the following criteria.
 
-Use only the supplied evidence for account claims. Do not contact anyone, send campaigns, access customer systems or use private data. No paid software is needed.
+Listening, adapting in the moment, asking permission and following through on the agreed action.
 
-## Your mission
+## What is Voidr?
+
+Voidr works alongside enterprise IT teams to automate repetitive tasks. Cite two official pages from [Voidr](https://www.voidr.co) or [our LinkedIn page](https://linkedin.com/company/voidrco) with access dates. Explain one relevant capability and what you would still need to verify.
+
+## Voidr Engagement Model — Fixed Premises
+
+- Use the case IDs to support account claims. Label estimates and unknowns.
+- A person must review any proposed outreach or operational decision. Respect requests to stop contact.
+- Use fictional data only. Do not contact people, send campaigns or connect to customer systems.
+
+## Materials Provided
+
+Read [the fictional account packet](../case.md). Download [the Voidr HTML template](../template.html) using GitHub's download button. No paid software is required.
+
+## Your Mission
 
 You are at Sol Rail's technical talk. Alex has two minutes before leaving. A partner also wants an update on Meridian.
+
+## Challenge Components
+
+### Part 1: Conversation plan and CRM notes
 
 1. Choose one thing from the talk agenda to ask Alex about. Write a short opening that someone could actually say in person.
 2. Record the conversation in your video. Alex interrupts with “Our last pilot took six months and left more work for the team.” Acknowledge the concern, ask a useful question, then respond to “Send me something.” You can play both sides.
 3. Show two endings. In one, Alex agrees to a specific next step. In the other, Alex declines further contact. Write the follow-up for the first and the CRM entry for each.
 4. Draft a short introduction request for the Meridian partner. Explain which information you can share and how you would prevent two people from approaching the same buyer.
 
+#### Format and Design Requirements
+
+Use a single offline HTML file in English. Aim for 4–6 slides. Adapt the template, remove placeholders and put supporting calculations, tables or copyable code in the appendix. If asked for a one-page brief, fit it on one slide.
+
+### Part 2: Meetup conversation (Video Deliverable)
+
+#### Scenario
+
+You meet Alex as the session ends. A partner may also be able to introduce you at Meridian.
+
+#### What You Must Demonstrate
+
+Play the exchange and both endings. Show how each response changes your next action.
+
+#### Video Guidelines
+
+Share your screen and keep your camera on throughout the 10–15 minutes. Explain one choice that changed during the exercise. You can play both sides of a conversation.
+
+### Part 3: AI-Assisted Preparation (Required)
+
+Use AI during the exercise. Include one suggestion in your HTML, how you checked it and what you changed or rejected. Identify your own contribution and keep your working notes for the interview.
+
 ## Deliverables
 
-1. **One standalone HTML presentation in English.** Download [the Voidr template](../template.html) using GitHub's download button. Aim for 4–6 slides. Adapt the layouts, remove instructions and placeholders, and put supporting tables or copyable code in the appendix. Check that it opens offline. Use the short account brief as a single slide if your assignment asks for one page.
-2. **A video walkthrough.** Demonstrate the assignment above, explain one choice that changed as you worked and show the evidence behind the decision. For a role-play, record the interaction as part of the walkthrough.
-3. **AI-assisted preparation.** Use AI during the exercise. In the HTML, include one suggestion you checked, corrected or rejected and how you verified it. Identify your contribution. Keep your working notes for the interview.
+- The HTML file with your work and AI review.
+- A link to your recorded walkthrough in English.
 
-## Timeline and submission
+## Timeline
 
-Stop after six hours and identify anything unfinished. The deadline is five days from the invitation. Reply to your invitation if you need an adjustment or clarification.
+Submit within five days of the invitation. Plan for 4–6 hours. Stop after six hours and identify anything unfinished.
+
+## How to Submit
 
 Email **hiring@jobs.voidr.co** from your application address with the subject `[ Technical Challenge Voidr ] - Your Full Name`. Include the role, your time spent, the HTML file or a download link, and a link to your video. Check access from a signed-out browser before sending.
 
-## What happens next
+## What Happens Next
 
-We review the following evidence. **Listening, adapting in the moment, asking permission and following through on the agreed action.** If you advance, you will have a 45-minute conversation with the hiring team. Be ready to adapt your work. For example, “Alex can only refer you to the person on call.” You will receive feedback on the stages you complete.
+### If you pass this stage
+
+You will have a 45-minute conversation with the hiring team. Be ready to adapt your work. For example, “Alex can only refer you to the person on call.”
+
+### If you don't pass this stage
+
+You will receive feedback on the stages you complete.
+
+## Questions?
+
+Reply to your invitation if you need a clarification or an adjustment.
+
+## About the Role
+
+Build relationships at technical events and through partners. Keep the commitments you make to buyers.
 
 [Voidr careers](https://www.voidr.co/pt-br/empresa/carreiras)
