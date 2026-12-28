@@ -1,0 +1,8 @@
+ticket,release,checks_passed,checks_expected,evidence
+T01,A,5,5,synthetic-log-01
+T02,A,3,5,synthetic-log-02
+T03,A,5,5,
+T04,B,4,4,synthetic-log-04
+T04,B,3,4,synthetic-log-05
+T05,B,0,0,synthetic-log-06
+T06,B,6,5,synthetic-log-07

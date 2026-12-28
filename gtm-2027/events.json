@@ -1,0 +1,10 @@
+[
+  {"id":"e1","account":"meridian","contact":"jo@meridian.example","type":"opt_in","source":"meetup"},
+  {"id":"e2","account":"meridian","contact":" JO@meridian.example ","type":"opt_in","source":"partner"},
+  {"id":"e3","account":"northline","type":"account_opt_out","source":"crm"},
+  {"id":"e4","account":"northline","contact":"lee@northline.example","type":"opt_in","source":"import"},
+  {"id":"e5","account":"sol","contact":null,"type":"opt_in","source":"meetup"},
+  {"id":"e6","account":"sol","contact":"alex@sol.example","type":"opt_in","source":"meetup"},
+  {"id":"e6","account":"sol","contact":"alex@sol.example","type":"opt_in","source":"meetup"},
+  {"id":"e7","account":"meridian","contact":"jo@meridian.example","type":"reply","source":"crm"}
+]
