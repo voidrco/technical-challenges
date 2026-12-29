@@ -1,26 +1,27 @@
-# A release at Meridian
+# Can Meridian spot a payment failure in time?
 
-All names, dates, people and figures in this exercise are fictional. Today is Monday, March 8, 2027. All dates use São Paulo time. Use this packet as the only source of account information. Cite the IDs when making a claim.
+All names, dates, people and figures in this exercise are fictional. Today is Monday, March 8, 2027. All dates use São Paulo time. A role-play may take place on a later date. Use this packet as the only source of account information. Cite the IDs when making a claim.
 
 ## Three possible accounts
 
 | ID | Source and date | What we know |
 | --- | --- | --- |
-| M1 | Meridian Bank engineering talk, Feb 25 | Before each app release, the team manually checks payment flows and copies evidence into a ticket. It released twice in February. The presenter did not quantify delays. |
+| M1 | Meridian Bank engineering talk, Feb 25 | Before each app release, the team manually checks payment flows and copies evidence into a ticket. It released twice in February. The presenter did not say how early these checks can reveal a payment problem. |
 | M2 | Meridian service desk sample, Mar 2 | In a sample of 100 payment tickets, an analyst spent 12 minutes per ticket collecting evidence. The sample covered one team for one week. |
-| M3 | Partner note, Mar 4 | A cloud account manager offers to introduce the team to Meridian's platform lead. No introduction has happened. No permission to share customer data or use logos was granted. |
+| M3 | Partner note, Mar 4 | A cloud account manager offers to introduce the team to Meridian's payments lead. No introduction has happened. No permission to share customer data or use logos was granted. |
 | M4 | Internal note, Mar 5 | Someone estimated that Meridian spends R$2 million a year on this process. No source, rate or ticket volume was recorded. |
+| M7 | Meridian incident review, Mar 3 | At 09:12 a simulated payment timed out. The first customer payment failure was recorded at 09:30. The review does not say when the team saw the warning or whether the two events shared a cause. |
 | R1 | Sol Rail hiring page, Mar 1 | Two open roles mention incident response and an on-call rotation. The page gives no incident count. |
-| R2 | Sol Rail conference agenda, Mar 18 | Its engineering director will speak on recovering failed deployments. The session is public. |
+| R2 | Sol Rail conference agenda, Mar 18 | Alex will discuss how a software change can delay freight departures and how the team decides when to intervene. The session is public. |
 | N1 | Northline Retail press release, Feb 15 | The company launched an AI shopping assistant. It reported no error rates or operational costs. |
 | N2 | CRM, Mar 5 | A Northline buyer requested no further outreach to their entire organization. |
 
 ## People and permissions
 
-- M5. Jo, Meridian's platform lead, can describe release checks. Jo has not confirmed budget, sponsorship or access to systems.
-- M6. Sam, Meridian's operations director, approves changes to the service desk. Sam wants fewer handoffs. The budget holder is unknown.
-- R3. Alex, Sol Rail's engineering director, is open to technical discussions after the talk. An attendee badge does not grant permission for marketing.
-- V1. A Voidr engineer can show a local prototype that collects synthetic ticket evidence for human review. It cannot change production, approve a payment or guarantee savings. Commercial terms need a separate review.
+- M5. Jo leads Meridian’s payments product and tracks whether customers can complete a payment. Jo has not confirmed budget, sponsorship or access to systems.
+- M6. Sam, Meridian’s operations director, approves changes to the service desk. Sam wants the team to recognize a payment problem before customers report it. The budget holder is unknown.
+- R3. Alex, who leads freight operations at Sol Rail, is open to technical discussions after the talk. An attendee badge does not grant permission for marketing.
+- V1. A Voidr engineer can show a local prototype that flags incomplete or conflicting payment checks for human review using synthetic tickets. It cannot change a live system, approve a release or payment, predict an outage or guarantee savings. Commercial terms need a separate review.
 
 ## What happened at a previous meetup
 

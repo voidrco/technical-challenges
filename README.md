@@ -2,7 +2,7 @@
   <img src="https://unicorn-images.b-cdn.net/277503c3-f842-45d5-88de-69c30719b278?optimizer=gif" width="200" alt="Voidr Logo" />
 </p>
 
-<h3 align="center">From Hourly IT Services to AI-Native Operations</h3>
+<h3 align="center">AI to anticipate failures in the systems your business relies on</h3>
 
 # Technical Challenges
 
@@ -16,10 +16,10 @@ Find the role in your invitation. Check [Voidr careers](https://www.voidr.co/pt-
 
 | Position | Challenge | Description |
 |----------|-----------|-------------|
-| Business Development Representative | [Technical challenge](./gtm-2027/hunter-prospeccao/) | Earn a first conversation with a technical buyer |
+| Business Development Representative | [Technical challenge](./gtm-2027/hunter-prospeccao/) | Qualify a business opportunity through direct outreach |
 | Growth Associate | [Technical challenge](./gtm-2027/hunter-relacionamento/) | Turn an event conversation into an agreed next step |
 | GTM Engineer | [Technical challenge](./gtm-2027/gtm-engineer-junior/) | Build a reliable queue for commercial follow-up |
-| Sales Engineer | [Technical challenge](./gtm-2027/sales-engineer-junior/) | Demonstrate a safe proof of concept for a release team |
+| Sales Engineer | [Technical challenge](./gtm-2027/sales-engineer-junior/) | Design a pilot to test whether a team could spot a payment failure in time |
 | Market Intelligence · Internship | [Technical challenge](./gtm-2027/inteligencia-comercial-estagio/) | Produce a defensible account recommendation |
 | Field Marketing · Internship | [Technical challenge](./gtm-2027/marketing-eventos-estagio/) | Design a technical meetup that leads to useful meetings |
 

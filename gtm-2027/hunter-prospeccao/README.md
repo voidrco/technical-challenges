@@ -2,7 +2,7 @@
   <img src="https://unicorn-images.b-cdn.net/277503c3-f842-45d5-88de-69c30719b278?optimizer=gif" width="200" alt="Voidr Logo" />
 </p>
 
-<h3 align="center">From Hourly IT Services to AI-Native Operations</h3>
+<h3 align="center">AI to anticipate failures in the systems your business relies on</h3>
 
 # Business Development Representative Technical Challenge
 
@@ -14,13 +14,15 @@ Record a 10–15 minute video in English. Keep your camera on, your face visible
 
 ## Overview
 
-**Earn a first conversation with a technical buyer.** We will assess your work on the following criteria.
+**Qualify a business opportunity through direct outreach.** We will assess your work on the following criteria.
 
 Relevance of the opening, handling an objection, qualification and a clear stopping rule.
 
 ## What is Voidr?
 
-Voidr works alongside enterprise IT teams to automate repetitive tasks. Cite two official pages from [Voidr](https://www.voidr.co) or [our LinkedIn page](https://linkedin.com/company/voidrco) with access dates. Explain one relevant capability and what you would still need to verify.
+Voidr builds and operates AI agents that help large companies detect signs of failure before customers are affected. The agents bring together evidence from different systems to help teams investigate the cause and act in time.
+
+Cite two official pages from [Voidr](https://www.voidr.co) or [our LinkedIn page](https://linkedin.com/company/voidrco) with access dates. Explain one relevant capability and what you would still need to verify.
 
 ## Voidr Engagement Model — Fixed Premises
 
@@ -34,15 +36,15 @@ Read [the fictional account packet](../case.md). Download [the Voidr HTML templa
 
 ## Your Mission
 
-You have 45 minutes of founder time next week. Decide where a first conversation is worth that time.
+Choose one company to approach. Your goal is to find out whether detecting a failure earlier matters enough to the business to justify a meeting with a Voidr founder.
 
 ## Challenge Components
 
 ### Part 1: Account selection and outreach
 
-1. Pick an account and a reason to approach it now. Cite two signals, name a missing fact and explain why you would wait on the other accounts.
-2. Write an initial email of up to 90 words to a named person. Show a direct route and an alternative through a partner. Pick one to try first and prevent duplicate outreach.
-3. In the video, open a call in 30 seconds. The buyer says “We already have automated tests.” Respond, ask two questions and request a specific next step. You can play both sides.
+1. Pick an account. Explain what could go wrong for its customers and why you would reach out now. Cite two signals, name a missing fact and explain why you would wait on the other accounts.
+2. Write an initial email of up to 90 words to a named person. Explain why that person is relevant to the decision. Compare direct outreach with a partner introduction. Say whether an introduction is available, which route you would try first and how you would avoid duplicate outreach.
+3. In the video, open a call in 30 seconds. The buyer says “We already monitor that.” Respond, ask two questions and request a specific next step. You can play both sides.
 4. Record the result in a CRM note with evidence, owner, date and a condition for stopping follow-up. Explain what is still missing before this counts as an opportunity.
 
 #### Format and Design Requirements
@@ -53,7 +55,7 @@ Use a single offline HTML file in English. Aim for 4–6 slides. Adapt the templ
 
 #### Scenario
 
-You are calling the person you selected. They have time for one question before their next meeting.
+You are calling the person you selected. They have two minutes before their next meeting.
 
 #### What You Must Demonstrate
 
@@ -65,7 +67,7 @@ Share your screen and keep your camera on throughout the 10–15 minutes. Explai
 
 ### Part 3: AI-Assisted Preparation (Required)
 
-Use AI during the exercise. Include one suggestion in your HTML, how you checked it and what you changed or rejected. Identify your own contribution and keep your working notes for the interview.
+Use AI in your work. In the HTML, show how you gave the model context, checked one suggestion against a source, calculation or test, and decided what to change or reject. Identify your own contribution and keep your working notes for the interview.
 
 ## Deliverables
 
@@ -96,6 +98,6 @@ Reply to your invitation if you need a clarification or an adjustment.
 
 ## About the Role
 
-Find relevant buyers, start conversations and qualify problems before booking technical time.
+Prospect large companies, qualify opportunities and prepare founders for meetings with potential customers.
 
 [Voidr careers](https://www.voidr.co/pt-br/empresa/carreiras)

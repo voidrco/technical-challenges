@@ -2,7 +2,7 @@
   <img src="https://unicorn-images.b-cdn.net/277503c3-f842-45d5-88de-69c30719b278?optimizer=gif" width="200" alt="Voidr Logo" />
 </p>
 
-<h3 align="center">From Hourly IT Services to AI-Native Operations</h3>
+<h3 align="center">AI to anticipate failures in the systems your business relies on</h3>
 
 # GTM Engineer Technical Challenge
 
@@ -20,7 +20,9 @@ Correct identity resolution, permissions, recovery, repeatable tests and an expl
 
 ## What is Voidr?
 
-Voidr works alongside enterprise IT teams to automate repetitive tasks. Cite two official pages from [Voidr](https://www.voidr.co) or [our LinkedIn page](https://linkedin.com/company/voidrco) with access dates. Explain one relevant capability and what you would still need to verify.
+Voidr builds and operates AI agents that help large companies detect signs of failure before customers are affected. The agents bring together evidence from different systems to help teams investigate the cause and act in time.
+
+Cite two official pages from [Voidr](https://www.voidr.co) or [our LinkedIn page](https://linkedin.com/company/voidrco) with access dates. Explain one relevant capability and what you would still need to verify.
 
 ## Voidr Engagement Model — Fixed Premises
 
@@ -34,7 +36,7 @@ Read [the fictional account packet](../case.md). Download [the Voidr HTML templa
 
 ## Your Mission
 
-Use [the event stream](../events.json) in file order. This is a standalone simulation of later events. Use only the stream for contact permissions.
+After a meetup on detecting failures before customers are affected, the sales team needs a reliable record of who requested a follow-up. Use [the event stream](../events.json) in file order. This is a standalone simulation of later events. Use only the stream for contact permissions.
 
 ## Challenge Components
 
@@ -67,7 +69,7 @@ Share your screen and keep your camera on throughout the 10–15 minutes. Explai
 
 ### Part 3: AI-Assisted Preparation (Required)
 
-Use AI during the exercise. Include one suggestion in your HTML, how you checked it and what you changed or rejected. Identify your own contribution and keep your working notes for the interview.
+Use AI in your work. In the HTML, show how you gave the model context, checked one suggestion against a source, calculation or test, and decided what to change or reject. Identify your own contribution and keep your working notes for the interview.
 
 ## Deliverables
 

@@ -2,7 +2,7 @@
   <img src="https://unicorn-images.b-cdn.net/277503c3-f842-45d5-88de-69c30719b278?optimizer=gif" width="200" alt="Voidr Logo" />
 </p>
 
-<h3 align="center">From Hourly IT Services to AI-Native Operations</h3>
+<h3 align="center">AI to anticipate failures in the systems your business relies on</h3>
 
 # Growth Associate Technical Challenge
 
@@ -20,7 +20,9 @@ Listening, adapting in the moment, asking permission and following through on th
 
 ## What is Voidr?
 
-Voidr works alongside enterprise IT teams to automate repetitive tasks. Cite two official pages from [Voidr](https://www.voidr.co) or [our LinkedIn page](https://linkedin.com/company/voidrco) with access dates. Explain one relevant capability and what you would still need to verify.
+Voidr builds and operates AI agents that help large companies detect signs of failure before customers are affected. The agents bring together evidence from different systems to help teams investigate the cause and act in time.
+
+Cite two official pages from [Voidr](https://www.voidr.co) or [our LinkedIn page](https://linkedin.com/company/voidrco) with access dates. Explain one relevant capability and what you would still need to verify.
 
 ## Voidr Engagement Model — Fixed Premises
 
@@ -34,13 +36,13 @@ Read [the fictional account packet](../case.md). Download [the Voidr HTML templa
 
 ## Your Mission
 
-You are at Sol Rail's technical talk. Alex has two minutes before leaving. A partner also wants an update on Meridian.
+Imagine it is March 18, just after the Sol Rail talk in R2. Alex has two minutes before leaving. A partner also wants an update on Meridian.
 
 ## Challenge Components
 
 ### Part 1: Conversation plan and CRM notes
 
-1. Choose one thing from the talk agenda to ask Alex about. Write a short opening that someone could actually say in person.
+1. Choose one point from the agenda and ask Alex how the team spots a risk to freight departures. Write a short opening that someone could actually say in person.
 2. Record the conversation in your video. Alex interrupts with “Our last pilot took six months and left more work for the team.” Acknowledge the concern, ask a useful question, then respond to “Send me something.” You can play both sides.
 3. Show two endings. In one, Alex agrees to a specific next step. In the other, Alex declines further contact. Write the follow-up for the first and the CRM entry for each.
 4. Draft a short introduction request for the Meridian partner. Explain which information you can share and how you would prevent two people from approaching the same buyer.
@@ -65,7 +67,7 @@ Share your screen and keep your camera on throughout the 10–15 minutes. Explai
 
 ### Part 3: AI-Assisted Preparation (Required)
 
-Use AI during the exercise. Include one suggestion in your HTML, how you checked it and what you changed or rejected. Identify your own contribution and keep your working notes for the interview.
+Use AI in your work. In the HTML, show how you gave the model context, checked one suggestion against a source, calculation or test, and decided what to change or reject. Identify your own contribution and keep your working notes for the interview.
 
 ## Deliverables
 
@@ -96,6 +98,6 @@ Reply to your invitation if you need a clarification or an adjustment.
 
 ## About the Role
 
-Build relationships at technical events and through partners. Keep the commitments you make to buyers.
+Build relationships with executives and partners, agree on useful next steps and follow through.
 
 [Voidr careers](https://www.voidr.co/pt-br/empresa/carreiras)
