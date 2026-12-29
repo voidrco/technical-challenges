@@ -1,0 +1,7 @@
+account,signal_id,signal_date,source_ref,signal
+meridian,m1,2027-02-25,M1,Manual payment flow checks
+meridian,m2,2027-03-02,M2,Evidence collection time measured
+meridian,m7,2027-03-03,M7,Payment timeout and later failure recorded
+sol,r1,2027-03-01,R1,Incident response hiring
+sol,r2,2027-03-18,R2,Freight operations talk
+northline,n1,2027-02-15,N1,Shopping assistant launched

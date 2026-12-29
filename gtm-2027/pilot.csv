@@ -1,0 +1,9 @@
+case_id,customer_impact,impact_at,baseline_seen_at,agent_seen_at
+P01,yes,09:30,09:26,09:12
+P02,yes,10:00,09:48,09:50
+P03,yes,11:25,11:28,11:21
+P04,yes,12:15,12:09,
+P05,yes,13:40,,13:29
+P06,no,,,14:00
+P07,no,,,
+P08,no,,16:01,
