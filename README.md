@@ -16,12 +16,12 @@ Find the role in your invitation. Check [Voidr careers](https://www.voidr.co/pt-
 
 | Position | Challenge | Description |
 |----------|-----------|-------------|
-| Business Development Representative | [Technical challenge](./gtm-2027/hunter-prospeccao/) | Qualify a business opportunity through direct outreach |
-| Growth Associate | [Technical challenge](./gtm-2027/hunter-relacionamento/) | Turn an event conversation into an agreed next step |
-| GTM Engineer | [Technical challenge](./gtm-2027/gtm-engineer-junior/) | Build a reliable queue for commercial follow-up |
-| Sales Engineer | [Technical challenge](./gtm-2027/sales-engineer-junior/) | Design a pilot to test whether a team could spot a payment failure in time |
-| Market Intelligence · Internship | [Technical challenge](./gtm-2027/inteligencia-comercial-estagio/) | Produce a defensible account recommendation |
-| Field Marketing · Internship | [Technical challenge](./gtm-2027/marketing-eventos-estagio/) | Design a technical meetup that leads to useful meetings |
+| Business Development Representative | [Technical challenge](./gtm-2027/hunter-prospeccao/) | Qualify a sales opportunity through direct outreach |
+| Growth Associate | [Technical challenge](./gtm-2027/hunter-relacionamento/) | Develop a direct opportunity and follow up on a partner introduction |
+| GTM Engineer | [Technical challenge](./gtm-2027/gtm-engineer-junior/) | Build a tool that helps sales prioritize accounts |
+| Sales Engineer | [Technical challenge](./gtm-2027/sales-engineer-junior/) | Test whether payment alerts give a team enough time to act |
+| Market Intelligence · Internship | [Technical challenge](./gtm-2027/inteligencia-comercial-estagio/) | Decide which accounts are ready for outreach |
+| Field Marketing · Internship | [Technical challenge](./gtm-2027/marketing-eventos-estagio/) | Plan a technical event and measure the meetings it generates |
 
 ---
 

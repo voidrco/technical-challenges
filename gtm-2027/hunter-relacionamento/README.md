@@ -14,9 +14,7 @@ Record a 10–15 minute video in English. Keep your camera on, your face visible
 
 ## Overview
 
-**Turn an event conversation into an agreed next step.** We will assess your work on the following criteria.
-
-Listening, adapting in the moment, asking permission and following through on the agreed action.
+**Develop a direct opportunity and follow up on a partner introduction.** We’ll look at how you listen, follow up and distinguish a new opportunity from a partner’s contribution to an existing one.
 
 ## What is Voidr?
 
@@ -42,16 +40,16 @@ Imagine it is March 18, just after the Sol Rail talk in R2. Alex has two minutes
 
 ### Part 1: Conversation plan and CRM notes
 
-1. Choose one point from the agenda and ask Alex how the team spots a risk to freight departures. Write a short opening that someone could actually say in person.
+1. Use one point from the talk to ask Alex how the team spots risks to freight departures. Write the opening as you would say it.
 2. Record the conversation in your video. Alex interrupts with “Our last pilot took six months and left more work for the team.” Acknowledge the concern, ask a useful question, then respond to “Send me something.” You can play both sides.
-3. Show two endings. In one, Alex agrees to a specific next step. In the other, Alex declines further contact. Write the follow-up for the first and the CRM entry for each.
-4. Draft a short introduction request for the Meridian partner. Explain which information you can share and how you would prevent two people from approaching the same buyer.
+3. Show two endings. In the first, Alex agrees to a next step. Write a follow-up and explain who should join the next meeting. In the second, Alex declines further contact. Show what you would record in each case.
+4. Write a short request for the introduction in M3. Then use the first ending and the March 19 updates in G1 and G2. For each account, record the source, the partner’s contribution and the next step. Using Q1, how many qualified opportunities would you report?
 
 #### Format and Design Requirements
 
 Use a single offline HTML file in English. Aim for 4–6 slides. Adapt the template, remove placeholders and put supporting calculations, tables or copyable code in the appendix. If asked for a one-page brief, fit it on one slide.
 
-### Part 2: Meetup conversation (Video Deliverable)
+### Part 2: Executive conversation (Video Deliverable)
 
 #### Scenario
 
@@ -98,6 +96,6 @@ Reply to your invitation if you need a clarification or an adjustment.
 
 ## About the Role
 
-Build relationships with executives and partners, agree on useful next steps and follow through.
+Build direct relationships with enterprise executives, develop partnerships and generate qualified opportunities through both routes.
 
 [Voidr careers](https://www.voidr.co/pt-br/empresa/carreiras)

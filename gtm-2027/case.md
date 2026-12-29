@@ -1,6 +1,6 @@
-# Can Meridian spot a payment failure in time?
+# Voidr commercial team case files
 
-All names, dates, people and figures in this exercise are fictional. Today is Monday, March 8, 2027. All dates use São Paulo time. A role-play may take place on a later date. Use this packet as the only source of account information. Cite the IDs when making a claim.
+All names, dates, people and figures in this exercise are fictional. Today is Monday, March 8, 2027. All dates use São Paulo time. A role-play may take place on a later date. Use only the case files linked in your exercise for account research. Cite the source IDs.
 
 ## Three possible accounts
 
@@ -28,3 +28,15 @@ All names, dates, people and figures in this exercise are fictional. Today is Mo
 E1. The organizer spent R$3,000. Of 40 invitations to distinct people, 24 registered, 16 attended, 8 opted into follow-up, 4 booked a meeting and 3 attended a meeting. One meeting identified a named process owner, a measurable problem and a dated next step. All counts refer to the same group. An opportunity requires all three conditions.
 
 E2. For the next meetup, a room for 20 costs R$1,200. Catering costs R$50 per attendee. A recording costs R$900. A partner offers a room at no charge for a joint event with prior approval. That approval is pending. Your spending limit is R$3,000. You have one engineer for a 20-minute demonstration and one founder for questions.
+
+## Commercial evidence for the role exercises
+
+Each exercise specifies which updates to use. Keep the scenarios separate, even when they mention the same company.
+
+- Q1. A qualified opportunity requires a named process owner, a measurable problem confirmed by the buyer and a dated next step. Record one origin per opportunity. A partner who helps after a direct conversation can get credit for contributing without creating a second opportunity.
+- B1. In a previous outbound campaign, two separate groups of similar companies received different outreach sequences. In 30 days, sequence A reached 40 companies, booked 10 meetings, held 6 and generated 2 qualified opportunities. Sequence B reached 40, booked 7, held 6 and generated 3. One meeting per company at most. The groups were small and were not randomly assigned.
+- G1. On March 19, Alex confirms that two departures were delayed last month. Alex owns the departure process and agrees to a technical review on March 24. A partner then offers to help with that same review. This update applies only to the successful branch of the Growth role-play.
+- G2. In a separate March 19 update, the partner in M3 has introduced Jo. Jo wants a slide deck but has not confirmed a measurable issue or a next meeting.
+- I1. An account is ready for prospecting when the research brief includes a dated, verifiable signal, a named relevant person, a plausible business impact, a timely reason to engage and a question to verify. A company-wide block always prevents outreach. Research readiness is distinct from a buyer confirming a problem.
+- I2. For the final minute of the Market Intelligence video only, assume the Meridian case owner clarifies that M2 covers an unusually busy week. Revise the brief aloud.
+- F1. At the event in E1, nine attendees represented five distinct priority companies. Six of those nine opted in. Two of the three meetings held were with two different priority companies. The other attendee details are unavailable. The organizer wants to meet more priority companies next time.

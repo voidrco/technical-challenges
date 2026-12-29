@@ -14,9 +14,7 @@ Record a 10–15 minute video in English. Keep your camera on, your face visible
 
 ## Overview
 
-**Design a technical meetup that leads to useful meetings.** We will assess your work on the following criteria.
-
-Audience fit, a workable budget, precise funnel math and a clear handoff with permission.
+**Plan a technical event and measure the meetings it generates.** We’ll look at who you invite, what they’ll learn and how you’ll measure results within the budget.
 
 ## What is Voidr?
 
@@ -36,22 +34,22 @@ Read [the fictional account packet](../case.md). Download [the Voidr HTML templa
 
 ## Your Mission
 
-Use E1 and E2 to plan a small event on spotting signs of failure before a service is interrupted. You have three weeks. Only confirmed resources can go into the base budget.
+Use E1, E2 and F1 to plan a small event on spotting signs of failure before a service is interrupted. You have three weeks. Only confirmed resources can go into the base budget.
 
 ## Challenge Components
 
 ### Part 1: Meetup plan and budget
 
-1. Pick an audience, a title and one concrete lesson. Write a short invitation and a 45-minute agenda. Use V1 to describe what the engineer can demonstrate and what attendees can learn from it.
-2. Compare hosting directly with using the partner venue. Provide a budget for 20 people, a fallback, owners and deadlines for the three most important tasks.
-3. Calculate the previous attendance rate among registrants, the cost per held meeting and the number of qualified opportunities. Explain why booked meetings and qualified opportunities differ.
+1. Choose whom to invite. Set targets for the number of priority companies represented and the number of meetings held. Explain how you would reach both targets with 20 seats. Write a short invitation and a 45-minute agenda based on V1.
+2. Compare renting the room with using the partner venue. Budget for 20 people. Name the three most important tasks, their owners and deadlines. What will you do if the partner declines?
+3. Use E1 and F1 to report attendance as a share of registrations, cost per meeting held and qualified opportunities. How many priority companies attended? How many meetings did they hold? Which results can you attribute to them?
 4. Write a follow-up for someone who opted in. Define the handoff to the Growth Associate. In the video, introduce the speaker in 30 seconds and show how you would measure the next event.
 
 #### Format and Design Requirements
 
 Use a single offline HTML file in English. Aim for 4–6 slides. Adapt the template, remove placeholders and put supporting calculations, tables or copyable code in the appendix. If asked for a one-page brief, fit it on one slide.
 
-### Part 2: Event rehearsal (Video Deliverable)
+### Part 2: Event briefing (Video Deliverable)
 
 #### Scenario
 
@@ -98,6 +96,6 @@ Reply to your invitation if you need a clarification or an adjustment.
 
 ## About the Role
 
-Organize technical events with engineers and partners and track the conversations that follow.
+Help produce technical events, attract priority companies and track meetings with the sales team.
 
 [Voidr careers](https://www.voidr.co/pt-br/empresa/carreiras)

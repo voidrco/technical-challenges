@@ -14,9 +14,7 @@ Record a 10–15 minute video in English. Keep your camera on, your face visible
 
 ## Overview
 
-**Produce a defensible account recommendation.** We will assess your work on the following criteria.
-
-Source quality, correct units, treatment of uncertainty and whether a BDR can act on the brief.
+**Decide which accounts are ready for outreach.** We’ll look at the quality of your sources, how you estimate the impact and what you recommend to sales.
 
 ## What is Voidr?
 
@@ -42,16 +40,16 @@ A founder needs to decide where earlier detection of a failure could make the bi
 
 ### Part 1: Account brief and calculations
 
-1. Compare all three accounts in a table. For each account, identify a potential business impact and separate observed evidence from assumptions and missing information. Include source IDs, dates and outreach restrictions.
+1. Compare the three companies in a table. Cite sources and dates, and separate facts from assumptions. Use I1 to mark each account as ready, missing evidence or blocked. What share of the three accounts is ready for outreach?
 2. Recommend one account. Identify the likely operational owner, a possible sponsor and the information needed before describing either as a buyer.
-3. Compute the observed workload in M2 with units. Show a formula for annual effort, a clearly labeled scenario and a sensitivity check. Explain what the workload tells you about business impact and how you would treat M4.
-4. Give a BDR two questions, a next step and a finding that would reverse your recommendation. In the video, show how you checked a claim suggested by AI.
+3. Calculate the workload in M2. Show the units, estimate annual effort under an explicit assumption and vary that assumption. Explain what this says about business impact and how you would treat M4.
+4. Give a BDR two questions and a next step. In the video, show how you checked one AI suggestion. In the final minute, apply I2 and explain what changes in your brief.
 
 #### Format and Design Requirements
 
 Use a single offline HTML file in English. Aim for 4–6 slides. Adapt the template, remove placeholders and put supporting calculations, tables or copyable code in the appendix. If asked for a one-page brief, fit it on one slide.
 
-### Part 2: Research review (Video Deliverable)
+### Part 2: Account review (Video Deliverable)
 
 #### Scenario
 
@@ -98,6 +96,6 @@ Reply to your invitation if you need a clarification or an adjustment.
 
 ## About the Role
 
-Help the team decide where to spend its time by checking sources, sizing problems and identifying gaps.
+Research and size markets, verify priority accounts and use feedback from sales to improve coverage.
 
 [Voidr careers](https://www.voidr.co/pt-br/empresa/carreiras)

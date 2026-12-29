@@ -14,9 +14,7 @@ Record a 10–15 minute video in English. Keep your camera on, your face visible
 
 ## Overview
 
-**Qualify a business opportunity through direct outreach.** We will assess your work on the following criteria.
-
-Relevance of the opening, handling an objection, qualification and a clear stopping rule.
+**Qualify a sales opportunity through direct outreach.** We’ll look at how you choose an account, handle an objection and decide whether to involve a founder.
 
 ## What is Voidr?
 
@@ -43,15 +41,15 @@ Choose one company to approach. Your goal is to find out whether detecting a fai
 ### Part 1: Account selection and outreach
 
 1. Pick an account. Explain what could go wrong for its customers and why you would reach out now. Cite two signals, name a missing fact and explain why you would wait on the other accounts.
-2. Write an initial email of up to 90 words to a named person. Explain why that person is relevant to the decision. Compare direct outreach with a partner introduction. Say whether an introduction is available, which route you would try first and how you would avoid duplicate outreach.
+2. Write an email of up to 90 words to someone involved in the decision. Explain why you chose them. Plan two follow-ups, including when and how to make contact. Account for any partner introduction and say when you would stop.
 3. In the video, open a call in 30 seconds. The buyer says “We already monitor that.” Respond, ask two questions and request a specific next step. You can play both sides.
-4. Record the result in a CRM note with evidence, owner, date and a condition for stopping follow-up. Explain what is still missing before this counts as an opportunity.
+4. Write a CRM note with the outcome, evidence, owner and next step. Apply Q1. Then compare the two campaigns in B1 using meetings held, attendance as a share of bookings and qualified opportunities per company reached. What would you test next?
 
 #### Format and Design Requirements
 
 Use a single offline HTML file in English. Aim for 4–6 slides. Adapt the template, remove placeholders and put supporting calculations, tables or copyable code in the appendix. If asked for a one-page brief, fit it on one slide.
 
-### Part 2: First call (Video Deliverable)
+### Part 2: Discovery call (Video Deliverable)
 
 #### Scenario
 
@@ -98,6 +96,6 @@ Reply to your invitation if you need a clarification or an adjustment.
 
 ## About the Role
 
-Prospect large companies, qualify opportunities and prepare founders for meetings with potential customers.
+Reach out to enterprise buyers, qualify opportunities and arrange meetings with the founders.
 
 [Voidr careers](https://www.voidr.co/pt-br/empresa/carreiras)

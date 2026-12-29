@@ -14,9 +14,7 @@ Record a 10–15 minute video in English. Keep your camera on, your face visible
 
 ## Overview
 
-**Design a pilot to test whether a team could spot a payment failure in time.** We will assess your work on the following criteria.
-
-Quality of discovery, working evidence checks, honest limits and adapting the same result to two audiences.
+**Test whether payment alerts give a team enough time to act.** We’ll check your calculations, how you explain the results and whether the evidence supports your recommendation.
 
 ## What is Voidr?
 
@@ -36,32 +34,32 @@ Read [the fictional account packet](../case.md). Download [the Voidr HTML templa
 
 ## Your Mission
 
-Meridian wants to know whether its team could have acted before payments failed in M7. You have [synthetic tickets](../tickets.csv) and no access to its systems.
+Meridian is deciding whether to expand a pilot. Compare the current system with the agent in [eight simulated cases](../pilot.csv). These cases are separate from M7. All times are local on the same day. The two alert columns show when the team saw each warning. A blank alert means the team saw no warning. If no customers were affected, count any alert as a false positive.
 
 ## Challenge Components
 
-### Part 1: Pilot design and local demo
+### Part 1: Customer pilot and decision
 
-1. Ask three discovery questions. Define a narrow pilot with a baseline, a measure of how early the team can act, an owner and a stop condition.
-2. Build a local demo in a spreadsheet, script or HTML. A ticket is ready for human review only when there is a unique consistent record, a positive expected count, all expected checks have passed and evidence is present. Flag conflicts and explain exclusions. Never approve a release.
-3. Show a normal ticket, a missing field and a conflicting record. Change one input in the demo. Explain to an engineer what would have to be integrated and to Sam what the demo actually proves.
-4. Calculate the observed effort in M2 and the interval between the two events in M7. Explain what you would need to verify before claiming the team could have prevented the disruption. Close with a decision and a next meeting.
+1. Ask three questions to clarify the customer’s needs and constraints. Sam needs at least ten minutes to act. To expand the pilot, the agent must meet that threshold in at least four of the five cases with customer impact, beat the current system on that measure and produce at most one false positive.
+2. Build a local demo comparing the current system and the agent. Show the warning time for each case with customer impact. Count timely warnings, late or missing warnings and false positives for each method.
+3. Explain how you would check alert timestamps with read-only access. Which action still requires human approval? Why can’t M7 alone tell you how much time the team had to act?
+4. Recommend whether to expand, revise or stop the pilot. Repeat the comparison with a 12-minute threshold. Propose one next test, who should decide and when to review the outcome.
 
-Include the formulas or copyable source and expected results in the HTML.
+Use a spreadsheet, HTML or a local script. Include formulas or source and expected results in the HTML appendix. Do not connect to any live system.
 
 #### Format and Design Requirements
 
 Use a single offline HTML file in English. Aim for 4–6 slides. Adapt the template, remove placeholders and put supporting calculations, tables or copyable code in the appendix. If asked for a one-page brief, fit it on one slide.
 
-### Part 2: Technical discovery and demo (Video Deliverable)
+### Part 2: Pilot review (Video Deliverable)
 
 #### Scenario
 
-An engineer and Sam are evaluating the same pilot. Sam asks how much time the team would have had to act.
+An engineer wants to check your calculations. Sam needs a decision on the wider trial.
 
 #### What You Must Demonstrate
 
-Run the demo for both audiences. Show a changed input, the decision that still needs a human and what you would measure next.
+Demonstrate a timely alert, a miss and a false positive. Change the intervention time, then explain the decision to Sam in plain language.
 
 #### Video Guidelines
 
@@ -88,7 +86,7 @@ Email **hiring@jobs.voidr.co** from your application address with the subject `[
 
 ### If you pass this stage
 
-You will have a 45-minute conversation with the hiring team. Be ready to adapt your work. For example, “The client will allow read-only access to ticket metadata but no logs.”
+You will have a 45-minute conversation with the hiring team. Be ready to adapt your work. For example, “Security allows only aggregate results to leave the customer environment.”
 
 ### If you don't pass this stage
 
@@ -100,6 +98,6 @@ Reply to your invitation if you need a clarification or an adjustment.
 
 ## About the Role
 
-Translate an operational problem into a testable pilot and explain the results to technical and business teams.
+Lead technical discovery, demonstrations and proofs of concept with enterprise customers and advise on deployment.
 
 [Voidr careers](https://www.voidr.co/pt-br/empresa/carreiras)
